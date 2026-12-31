@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/world_core",
+    "crates/agent_core",
+    "crates/brain_sim",
+    "crates/storage",
+    "apps/daemon",
+]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+bincode = "1"
+redb = "2"

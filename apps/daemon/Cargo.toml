@@ -1,0 +1,9 @@
+[package]
+name = "daemon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+world_core = { path = "../../crates/world_core" }
+brain_sim = { path = "../../crates/brain_sim" }
+storage = { path = "../../crates/storage" }
