@@ -3,7 +3,7 @@ use storage::Store;
 use world_core::{Miracle, WorldState};
 
 fn main() {
-    let store = Store::open("data/anamnesis.redb").expect("open store");
+    let store = Store::open("data/anamneziz.redb").expect("open store");
 
     let mut main_world = WorldState::new("main", 42, 16, 16, 24);
     for _ in 0..100 {
